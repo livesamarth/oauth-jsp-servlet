@@ -6,14 +6,14 @@
          metadata-complete="false">
     <context-param>
         <param-name>com.auth0.domain</param-name>
-        <param-value>dev-nehri0gg.us.auth0.com</param-value>
+        <param-value>{YOUR_AUTH0_DOMAIN}</param-value>
     </context-param>
     <context-param>
         <param-name>com.auth0.clientId</param-name>
-        <param-value>RWpmjL926qigYm9WHIxPhopOHzNi9z7f</param-value>
+        <param-value>{YOUR_AUTH0_CLIENT_ID}</param-value>
     </context-param>
     <context-param>
         <param-name>com.auth0.clientSecret</param-name>
-        <param-value>f8ZBLN1XbBN3LgFvU_Msulbb1UobZgQa3lDOHsP8b0iohDvgjuWwXtg_YT2ypT7D</param-value>
+        <param-value>{YOUR_AUTH0_CLIENT_SECRET}</param-value>
     </context-param>
 </web-app>
